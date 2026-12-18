@@ -1,0 +1,321 @@
+# DATOS DE EJEMPLO ANONIMIZADOS para el repositorio público.
+# Sustituye contacto, empresas e instituciones por los tuyos en una copia local no versionada.
+# =============================================================================
+# CV MAESTRO - fuente única de verdad de CV Tailor
+# =============================================================================
+# La aplicación solo puede SELECCIONAR, REORDENAR y REFORMULAR lo que hay aquí.
+# Si algo no está en este archivo, no puede aparecer en un CV generado.
+#
+# Reglas del archivo:
+#   - Cada elemento tiene un `id` único (la aplicación se niega a arrancar si
+#     hay dos iguales). No cambies un id ya usado: el historial lo referencia.
+#   - Los textos admiten dos formas:
+#         campo: {es: "texto", en: "text"}     # una versión por idioma
+#         campo: "Texto"                        # igual en ambos idiomas
+#     Si falta un idioma, la aplicación traduce de forma controlada y lo avisa.
+#   - `tech` enumera las tecnologías que ESE elemento demuestra. El validador
+#     solo permite mencionar una tecnología en una línea si consta en el texto
+#     o en el `tech` de su elemento de origen.
+#
+# partir de tu CV en español. Léelas una vez y ajústalas a tu forma de expresarte.
+# =============================================================================
+
+contact:
+  name: Nombre Apellido (ejemplo)
+  headline:
+    es: Desarrollador Python Junior | IA y Ciencia de Datos
+    en: Junior Python Developer | AI and Data Science
+  location:
+    es: Ciudad, España
+    en: City, Spain
+  email: nombre.apellido@example.com
+  linkedin: linkedin.com/in/nombre-apellido
+  github: github.com/usuario
+
+summary:
+  id: sum-perfil
+  text:
+    es: >-
+      Desarrollador Python junior orientado a Ciencia de Datos e Inteligencia
+      Artificial. Cursando el Máster en Inteligencia Artificial e Ingeniería
+      del Conocimiento, con ejercicios prácticos en PyTorch, TensorFlow y
+      scikit-learn, y experiencia en limpieza, análisis y visualización de
+      datos en prácticas (Empresa de Datos (ejemplo)). Cinco años liderando equipos y
+      operaciones logísticas, con enfoque en procesos y resultados.
+    en: >-
+      Junior Python developer focused on Data Science and Artificial
+      Intelligence. Currently completing a Master's in Artificial Intelligence
+      and Knowledge Engineering, with hands-on exercises in PyTorch, TensorFlow
+      and scikit-learn, and internship experience in data cleaning, analysis
+      and visualisation (Empresa de Datos (ejemplo)). Five years leading teams and
+      logistics operations, with a focus on processes and results.
+
+# -----------------------------------------------------------------------------
+# EXPERIENCIA
+# category: tech -> "Experiencia en desarrollo y datos"
+#           management -> "Experiencia en gestión"
+# -----------------------------------------------------------------------------
+experience:
+  - id: exp-nexeus
+    company: Empresa de Datos (ejemplo)
+    # Si el puesto oficial en español fue otro (p. ej. "Becario de datos"),
+    # cámbialo en `es`.
+    title: Data Intern
+    # ni modalidad (remoto/presencial) de las prácticas.
+    dates:
+      es: Jun – Ago 2026
+      en: Jun – Aug 2026
+    category: tech
+    achievements:
+      - id: exp-nexeus-a1
+        text:
+          es: Limpieza, transformación y análisis exploratorio de datos estructurados para extraer conclusiones.
+          en: Cleaning, transformation and exploratory analysis of structured data to draw conclusions.
+        # (¿Python y Pandas? ¿SQL?). Si lo añades a `tech`, la aplicación podrá
+        # mencionarlo; mientras esté vacío, no lo hará.
+        tech: []
+      - id: exp-nexeus-a2
+        text:
+          es: Diseño y desarrollo de dashboards e informes interactivos con Looker Studio.
+          en: Design and development of interactive dashboards and reports with Looker Studio.
+        tech: [Looker Studio]
+      - id: exp-nexeus-a3
+        text:
+          es: Redacción de documentación técnica y manuales de despliegue.
+          en: Writing of technical documentation and deployment manuals.
+        tech: []
+
+  - id: exp-semilleros-jefe
+    # 2020 – 2025". Aquí son dos entradas independientes; el nombre de empresa
+    # de la primera se ha interpretado como "Empresa Logística (ejemplo)".
+    company: Empresa Logística (ejemplo)
+    title:
+      es: Jefe de Expedición
+      # "Shipping Supervisor".
+      en: Head of Dispatch
+    dates: 2022 – 2025
+    category: management
+    achievements:
+      - id: exp-semilleros-jefe-a1
+        text:
+          es: Planificación operativa del almacén y cumplimiento estricto de los plazos de entrega.
+          en: Operational planning of the warehouse and strict compliance with delivery deadlines.
+      - id: exp-semilleros-jefe-a2
+        text:
+          es: Control del ciclo de pedidos y evaluación del rendimiento mediante ERP.
+          en: Control of the order cycle and performance evaluation using an ERP.
+        tech: [ERP]
+      - id: exp-semilleros-jefe-a3
+        text:
+          es: Liderazgo, formación y coordinación diaria de un equipo multidisciplinar.
+          en: Leadership, training and daily coordination of a multidisciplinary team.
+        # aplicación podrá citar la cifra; nunca la inventará.
+
+  - id: exp-garden-segundo
+    # dentro del grupo Empresa Logística (ejemplo).
+    company: Empresa Comercial (ejemplo)
+    title:
+      es: Segundo Encargado
+      en: Assistant Manager
+    dates: 2020 – 2022
+    category: management
+    achievements:
+      - id: exp-garden-segundo-a1
+        text:
+          es: Gestión integral de ventas, supervisión de TPV y ejecución de campañas promocionales.
+          en: End-to-end sales management, supervision of the point-of-sale (POS) system and execution of promotional campaigns.
+        tech: [TPV]
+      - id: exp-garden-segundo-a2
+        text:
+          es: Dirección operativa del centro durante las ausencias del encargado.
+          en: Operational management of the centre during the manager's absences.
+
+# -----------------------------------------------------------------------------
+# PROYECTOS (todos académicos, según el CV)
+# -----------------------------------------------------------------------------
+projects:
+  - id: proj-neocare
+    name: NeocareHealth
+    subtitle:
+      es: Tablero Kanban para entornos clínicos (proyecto académico)
+      en: Kanban board for clinical settings (academic project)
+    tech: [FastAPI, React, PostgreSQL, JWT, Render, Vercel]
+    # exacta del repositorio se ha deducido. Compruébala.
+    url: github.com/usuario/proyecto-web
+    details:
+      - id: proj-neocare-d1
+        text:
+          es: Aplicación web full-stack con roles de usuario, registro de horas, analíticas y registro de auditoría.
+          en: Full-stack web application with user roles, time tracking, analytics and an audit log.
+
+  - id: proj-ecoenergy
+    name: EcoEnergy Solutions
+    subtitle:
+      es: Análisis exploratorio y dashboard de BI (proyecto académico)
+      en: Exploratory analysis and BI dashboard (academic project)
+    tech: [Python, Pandas, Seaborn, Looker Studio]
+    # no es un nombre de repositorio válido (lleva un espacio). Se deja solo
+    # el perfil; sustitúyelo por la URL real.
+    url: github.com/usuario
+    details:
+      - id: proj-ecoenergy-d1
+        text:
+          es: Correlación de 0,89 entre consumo (kWh) y coste; detección de variables sintéticas en el origen de datos.
+          en: Correlation of 0.89 between consumption (kWh) and cost; detection of synthetic variables in the data source.
+
+  - id: proj-greenmart
+    name: GreenMart
+    subtitle:
+      es: Limpieza y normalización de datos de retail (proyecto académico)
+      en: Retail data cleaning and normalisation (academic project)
+    tech: [Python, Pandas, Jupyter]
+    url: github.com/usuario/limpieza-datos
+    details:
+      - id: proj-greenmart-d1
+        text:
+          es: "10.400 filas y 11 columnas: duplicados, nulos, valores atípicos y validación del 100 % de los totales."
+          en: "10,400 rows and 11 columns: duplicates, nulls, outliers and validation of 100% of the totals."
+
+# -----------------------------------------------------------------------------
+# FORMACIÓN
+# -----------------------------------------------------------------------------
+education:
+  - id: edu-master-ia
+    title:
+      es: Máster en Inteligencia Artificial e Ingeniería del Conocimiento
+      en: Master's in Artificial Intelligence and Knowledge Engineering
+    institution: Escuela de Tecnología (ejemplo)
+    # traducido como "Master's". Decide si prefieres "Master's programme".
+    dates:
+      es: En curso
+      en: In progress
+    details:
+      - id: edu-master-ia-d1
+        text:
+          es: "Prácticas con PyTorch y TensorFlow: proyecto de ML de extremo a extremo, red neuronal para predicción de abandono de clientes e IA generativa en visión artificial."
+          en: "Hands-on work with PyTorch and TensorFlow: end-to-end ML project, neural network for customer churn prediction and generative AI in computer vision."
+        tech: [PyTorch, TensorFlow]
+
+  - id: edu-curso-python
+    title:
+      es: Curso de Programación Python
+      en: Python Programming Course
+    institution: Escuela de Tecnología (ejemplo)
+    dates:
+      es: Ago 2026
+      en: Aug 2026
+
+  - id: edu-derecho
+    title:
+      es: Grado en Derecho
+      # ha traducido como "Bachelor's Degree in Law".
+      en: Bachelor's Degree in Law
+    institution: Universidad (ejemplo)
+    dates: "2015"
+
+  - id: edu-gm-electronica
+    title:
+      es: Grado Medio en Equipos Electrónicos de Consumo
+      en: Vocational Diploma in Consumer Electronic Equipment
+    institution: I.E.S. Mare Nostrum
+    dates: "2005"
+
+# -----------------------------------------------------------------------------
+# CERTIFICACIONES
+# -----------------------------------------------------------------------------
+certifications:
+  - id: cert-ibm-ai-fundamentals
+    name: Artificial Intelligence Fundamentals
+    issuer: IBM
+  - id: cert-google-ai-professional
+    name: Google AI Professional Certificate
+    issuer: Google (Coursera)
+  - id: cert-ai-app-building
+    name: AI for App Building
+    # Añádela aquí (p. ej. issuer: ...) si procede. Ninguna lleva fecha.
+    issuer: null
+
+# -----------------------------------------------------------------------------
+# HABILIDADES
+# kind: technical -> sus nombres son términos protegidos por el validador.
+#       soft      -> habilidades blandas (texto traducible).
+# -----------------------------------------------------------------------------
+skill_groups:
+  - id: skg-lenguajes
+    name: {es: Lenguajes, en: Languages}
+    items:
+      - {id: sk-python, name: Python}
+      - {id: sk-javascript, name: JavaScript}
+
+  - id: skg-ia-ml
+    name: {es: IA y Machine Learning, en: AI and Machine Learning}
+    items:
+      - {id: sk-pytorch, name: PyTorch}
+      - {id: sk-tensorflow, name: TensorFlow}
+      - {id: sk-scikit-learn, name: scikit-learn}
+      - {id: sk-opencv, name: OpenCV}
+
+  - id: skg-datos
+    name: {es: Datos, en: Data}
+    items:
+      - {id: sk-pandas, name: Pandas}
+      - {id: sk-numpy, name: NumPy}
+      - {id: sk-matplotlib, name: Matplotlib}
+      - {id: sk-seaborn, name: Seaborn}
+      - {id: sk-looker-studio, name: Looker Studio}
+
+  - id: skg-backend-web
+    name: {es: Backend y web, en: Backend and web}
+    items:
+      - {id: sk-fastapi, name: FastAPI}
+      - {id: sk-flask, name: Flask}
+      - {id: sk-react, name: React}
+      - id: sk-api-rest
+        name: {es: API REST, en: REST APIs}
+      - {id: sk-jwt, name: JWT}
+      - {id: sk-flet, name: Flet}
+
+  - id: skg-bases-datos
+    name: {es: Bases de datos, en: Databases}
+    items:
+      - {id: sk-postgresql, name: PostgreSQL}
+      - {id: sk-sqlite, name: SQLite}
+
+  - id: skg-herramientas
+    name: {es: Herramientas, en: Tools}
+    items:
+      # habilidades individuales para poder seleccionarlas por separado.
+      - {id: sk-git, name: Git}
+      - {id: sk-github, name: GitHub}
+      - {id: sk-jupyter, name: Jupyter}
+      - {id: sk-colab, name: Colab}
+      - {id: sk-vscode, name: VS Code}
+      - {id: sk-pycharm, name: PyCharm}
+
+  - id: skg-blandas
+    name: {es: Habilidades blandas, en: Soft skills}
+    kind: soft
+    items:
+      - id: sk-liderazgo
+        name: {es: Liderazgo, en: Leadership}
+      - id: sk-resolucion-problemas
+        name: {es: Resolución de problemas, en: Problem solving}
+      - id: sk-comunicacion
+        name: {es: Comunicación, en: Communication}
+      - id: sk-orientacion-resultados
+        name: {es: Orientación a resultados, en: Results orientation}
+      - id: sk-vision-comercial
+        name: {es: Visión comercial, en: Commercial awareness}
+
+# -----------------------------------------------------------------------------
+# IDIOMAS
+# -----------------------------------------------------------------------------
+languages:
+  - id: lang-castellano
+    name: {es: Castellano, en: Spanish}
+    level: {es: Nativo, en: Native}
+  - id: lang-ingles
+    name: {es: Inglés, en: English}
+    # (B2, C1...) o un certificado, ponlo aquí; la traducción "Advanced" es
+    # una interpretación.
+    level: {es: Alto, en: Advanced}

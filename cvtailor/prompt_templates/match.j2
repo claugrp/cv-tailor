@@ -1,0 +1,25 @@
+Compara los requisitos de una oferta con el CV MAESTRO del candidato y evalúa cada requisito con honestidad.
+
+PUESTO: {{ analysis.title }} en {{ analysis.company }} (nivel: {{ analysis.seniority }})
+
+REQUISITOS (cada uno con su referencia):
+{% for ref, kind, text in requirements -%}
+{{ ref }} [{{ "obligatorio" if kind == "must" else "deseable" }}] {{ text }}
+{% endfor %}
+CV MAESTRO:
+{{ catalogue }}
+
+Devuelve en "matches" exactamente un elemento por requisito, con:
+- ref: la referencia del requisito (M1, N1...).
+- status:
+    "cumple"     -> el CV lo respalda de forma directa.
+    "parcial"    -> hay evidencia relacionada pero incompleta (por ejemplo: se pide experiencia profesional y solo consta en proyectos académicos o formación; o consta una tecnología afín, no la pedida).
+    "no_consta"  -> el CV no contiene nada que lo respalde.
+- evidence_ids: identificadores del CV maestro que lo respaldan (obligatorio si el status es "cumple" o "parcial"; lista vacía si es "no_consta"). Usa solo identificadores que existan.
+- justification: una frase en español que explique la valoración.
+
+Sé estricto: en caso de duda entre dos valores, elige el más bajo. Un status sin evidencia válida se rebajará automáticamente a "no_consta".
+
+Además:
+- suggestions: de 2 a 5 sugerencias honestas, en español, sobre qué podría reforzar el candidato para este tipo de puesto (formación, un proyecto concreto, o datos que debería añadir a su CV maestro SI son ciertos). Nunca sugieras afirmar algo que no sea verdad.
+- overall_comment: dos o tres frases en español con la valoración global del encaje.

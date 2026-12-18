@@ -1,0 +1,19 @@
+Analiza la oferta de empleo delimitada por <oferta> y extrae sus datos. Limítate a lo que la oferta dice: no añadas requisitos que no mencione.
+
+Campos:
+- title: nombre del puesto.
+- company: nombre de la empresa; "No consta" si no aparece.
+- language: "es" o "en", el idioma en que está redactada la oferta.
+- must_have: requisitos obligatorios. Un requisito por elemento, en frases cortas y autocontenidas, en el idioma de la oferta.
+- nice_to_have: requisitos deseables o valorables, con el mismo criterio.
+- keywords: palabras clave técnicas (tecnologías, herramientas, metodologías), escritas tal como aparecen en la oferta.
+- seniority: intern, junior, mid, senior, lead o unknown.
+- work_mode: remote, hybrid, onsite o unknown.
+- location: ciudad o país si consta; null si no.
+- signals: otras señales útiles para decidir (salario, tipo de contrato, horario, idiomas exigidos, permisos de trabajo...).
+
+Si la oferta no separa obligatorios de deseables, considera obligatorio lo que se exige ("imprescindible", "required", "must") y deseable lo que se valora ("valorable", "nice to have", "plus").
+
+<oferta>
+{{ job_text }}
+</oferta>

@@ -1,0 +1,12 @@
+El validador automático ha rechazado algunas líneas del CV adaptado porque contienen información que no está en su elemento de origen. Corrígelas. Idioma de los textos: {{ "español" if lang == "es" else "inglés" }}.
+
+{% for item in items -%}
+LÍNEA {{ item.uid }}
+  Texto permitido (elemento original y sus datos): {{ item.allowed }}
+  Texto original: {{ item.original }}
+  Tu versión rechazada: {{ item.text }}
+  Motivos del rechazo:
+{% for msg in item.errors %}    - {{ msg }}
+{% endfor %}
+{% endfor -%}
+Devuelve en "fixes" un elemento por línea, con su "uid" y el "text" corregido. Elimina exactamente lo que el validador señala. Si no puedes reformular sin añadir nada, devuelve el texto original sin cambios.

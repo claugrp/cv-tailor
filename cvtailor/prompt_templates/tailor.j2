@@ -1,0 +1,44 @@
+Adapta el CV del candidato a la oferta. Todos los textos que redactes deben estar en {{ "español" if lang == "es" else "inglés" }}.
+
+OFERTA
+Puesto: {{ analysis.title }}
+Empresa: {{ analysis.company }}
+Nivel: {{ analysis.seniority }}
+Requisitos obligatorios:
+{% for r in analysis.must_have %}- {{ r }}
+{% endfor -%}
+Requisitos deseables:
+{% for r in analysis.nice_to_have %}- {{ r }}
+{% endfor -%}
+Palabras clave: {{ analysis.keywords | join(", ") }}
+
+CV MAESTRO (identificadores entre corchetes):
+{{ catalogue }}
+
+QUÉ DEBES DEVOLVER
+
+summary
+  - text: de 2 a 4 frases que reformulen el resumen [{{ summary_id }}] orientándolo a este puesto.
+  - source_ids: [{{ summary_id }}] más el identificador de cualquier otro elemento cuyos hechos menciones. Toda tecnología, cifra o dato del texto debe constar en alguno de esos elementos.
+
+experience
+  - Incluye todos los puestos (el orden lo fija la aplicación).
+  - Para cada puesto, "bullets" contiene los logros que quieras mostrar, del más al menos relevante para la oferta. Cada bullet lleva el "id" del logro original y su "text" reformulado.
+  - Un bullet solo puede contener información de SU logro (su texto y sus tech). No traslades tecnologías ni cifras de un logro a otro.
+  - En puestos poco relacionados con la oferta, elige como mucho uno o dos logros con valor transferible.
+
+projects
+  - Selecciona los proyectos relevantes y ordénalos del más al menos relevante. Misma regla para sus bullets.
+
+education_ids, certification_ids
+  - Identificadores en el orden en que deben aparecer. Puedes omitir lo irrelevante.
+
+skills
+  - Lista de grupos, del más al menos relevante. En cada grupo, "skill_ids" ordenadas por relevancia. Puedes omitir habilidades irrelevantes, nunca añadir.
+
+REGLAS DE REDACCIÓN
+- Reformular es cambiar el orden, el énfasis y el vocabulario para acercarlo al de la oferta, SIN añadir hechos. Si un logro ya está bien, puedes dejarlo igual.
+- No introduzcas palabras clave de la oferta en una línea si el elemento original no las respalda.
+- Conserva las cifras exactamente como están. No añadas cifras, siglas ni nombres propios nuevos.
+- No uses palabras que inflen el nivel (experto, avanzado, sólida experiencia, senior...).
+- Frases directas, sin primera persona en los logros.

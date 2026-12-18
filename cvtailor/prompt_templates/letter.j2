@@ -1,0 +1,46 @@
+Escribe una carta de presentación breve en {{ "español" if lang == "es" else "inglés" }} para esta oferta.
+
+OFERTA
+Puesto: {{ analysis.title }}
+Empresa: {{ analysis.company }}
+Modalidad: {{ analysis.work_mode }}{% if analysis.location %} | Ubicación: {{ analysis.location }}{% endif %}
+Requisitos obligatorios:
+{% for r in analysis.must_have %}- {{ r }}
+{% endfor -%}
+Requisitos deseables:
+{% for r in analysis.nice_to_have %}- {{ r }}
+{% endfor %}
+TEXTO ORIGINAL DE LA OFERTA (para que cites algo concreto de ella):
+<oferta>
+{{ job_text }}
+</oferta>
+
+ENCAJE YA EVALUADO
+Requisitos respaldados por el CV:
+{% for m in covered %}- {{ m.requirement }} (evidencia: {{ m.evidence | map(attribute="id") | join(", ") }})
+{% endfor -%}
+Requisitos NO respaldados (no los afirmes ni los insinúes):
+{% for m in missing %}- {{ m.requirement }}
+{% endfor %}
+CV MAESTRO:
+{{ catalogue }}
+
+INSTRUCCIONES
+- Límite estricto: {{ max_words }} palabras entre saludo, párrafos y despedida. Apunta a unas {{ target_words }}.
+- greeting: saludo breve{% if analysis.company != "No consta" %} dirigido al equipo de {{ analysis.company }}{% endif %}.
+- paragraphs: 3 párrafos cortos.
+    1. Por qué este puesto en esta empresa: cita el nombre de la empresa y algo concreto de la oferta.
+    2. Dos o tres evidencias del CV maestro que respondan a los requisitos más importantes, con sus datos reales.
+    3. Qué aporta el recorrido previo del candidato y disponibilidad para hablar. Si falta algún requisito relevante, puede reconocerse con naturalidad en una frase, sin disculparse.
+- closing: fórmula de despedida breve (la firma con el nombre la añade la aplicación).
+- evidence_ids: identificadores del CV maestro en los que te has apoyado.
+- Solo hechos del CV maestro. No añadas cifras, tecnologías ni experiencia que no consten. Puedes nombrar tecnologías de la oferta únicamente para decir que interesan o que se quieren aprender, nunca como algo que ya se domina.
+- Prohibidas las frases de plantilla: "Me dirijo a ustedes", "I am writing to express my interest", "team player", "apasionado por la tecnología", "empresa líder", y similares. Prohibidas las palabras que inflan el nivel.
+- Tono: profesional, directo y sincero. El candidato es junior y está en transición hacia el desarrollo de software; eso se dice con naturalidad.
+{% if feedback %}
+CORRECCIÓN NECESARIA
+Tu versión anterior fue rechazada por el validador por estos motivos:
+{% for msg in feedback %}- {{ msg }}
+{% endfor -%}
+Escríbela de nuevo evitando esos problemas.
+{% endif %}

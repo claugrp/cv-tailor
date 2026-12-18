@@ -1,0 +1,33 @@
+Desarrollador/a Python Junior (Datos) - Datalia Analytics
+Ciudad (híbrido, 2 días en oficina)
+
+Sobre nosotros
+Datalia Analytics es una consultora malagueña de analítica de datos. Ayudamos a empresas de retail y del sector energético a tomar decisiones con sus propios datos: construimos procesos de carga de datos, APIs internas y cuadros de mando.
+
+Qué harás
+- Desarrollar y mantener scripts y servicios en Python para la ingesta, limpieza y transformación de datos de clientes.
+- Construir y documentar APIs REST con FastAPI que exponen los datos a los equipos de negocio.
+- Crear dashboards e informes para clientes (Looker Studio o Power BI).
+- Escribir tests y documentación técnica de lo que desarrolles.
+- Participar en las revisiones de código del equipo.
+
+Requisitos imprescindibles
+- Conocimientos sólidos de Python y de la librería Pandas.
+- Experiencia (profesional, en prácticas o en proyectos propios) en limpieza y análisis de datos.
+- SQL y manejo de alguna base de datos relacional (preferiblemente PostgreSQL).
+- Control de versiones con Git.
+- Capacidad para documentar el trabajo y comunicarlo a perfiles no técnicos.
+
+Se valorará
+- Experiencia con FastAPI u otro framework web de Python.
+- Docker y nociones de despliegue en la nube (AWS o GCP).
+- Experiencia con herramientas de visualización (Looker Studio, Power BI).
+- Tests automatizados con pytest.
+- Formación en Machine Learning.
+
+Qué ofrecemos
+- Contrato indefinido a jornada completa. Salario: 22.000 - 26.000 euros brutos al año.
+- Modelo híbrido: 2 días por semana en nuestra oficina de Ciudad.
+- Plan de formación y mentor durante los primeros 6 meses.
+
+(Oferta de ejemplo: la empresa Datalia Analytics es ficticia.)

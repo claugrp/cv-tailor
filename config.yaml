@@ -1,0 +1,31 @@
+# Configuración de CV Tailor. La clave de la API no se guarda aquí:
+# 'api_key_env' es el NOMBRE de la variable de entorno que la contiene.
+provider: anthropic            # anthropic | ollama
+anthropic:
+  model: claude-sonnet-5-5
+  api_key_env: ANTHROPIC_API_KEY
+  api_url: https://api.anthropic.com/v1/messages
+  max_tokens: 4096
+  timeout_s: 120
+  # USD por millón de tokens. Valores orientativos: compruébalos en la página
+  # oficial de precios de Anthropic para el modelo que uses.
+  price_input_per_mtok: 2.0
+  price_output_per_mtok: 10.0
+ollama:
+  host: http://localhost:11434
+  model: llama3.1:8b
+  timeout_s: 600
+  num_ctx: 8192
+generation:
+  json_retries: 2              # reintentos si el modelo devuelve JSON no válido
+  regeneration_rounds: 2       # rondas de corrección tras un rechazo del validador
+  letter_max_words: 250
+  min_job_chars: 200
+  min_job_words: 40
+  temperature: 0.2             # solo se aplica a Ollama
+paths:
+  master_cv: cv_master.yaml
+  database: data/historial.sqlite3
+  output_dir: salidas
+  log_dir: logs
+log_level: INFO

@@ -1,0 +1,9 @@
+[project]
+name = "cv-tailor"
+version = "1.0.0"
+description = "Adapta un CV maestro a ofertas de trabajo concretas sin inventar contenido"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

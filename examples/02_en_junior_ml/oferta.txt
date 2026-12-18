@@ -1,0 +1,34 @@
+Junior Machine Learning Engineer
+Brightfield AI - Remote (EU time zones)
+
+About us
+Brightfield AI builds computer vision tools that help solar farm operators detect panel defects from drone imagery. We are a team of 14 people across Spain, Portugal and Germany.
+
+The role
+You will join our ML team to help train, evaluate and ship the models behind our inspection product.
+- Prepare and clean image and tabular datasets for training.
+- Train and evaluate deep learning models in PyTorch.
+- Write clean, tested Python code and contribute to our internal tooling.
+- Document experiments and present results to the wider team.
+
+Requirements
+- Good Python skills.
+- Hands-on experience with PyTorch or TensorFlow (academic projects are fine).
+- Understanding of the fundamentals of machine learning and neural networks.
+- Experience with data cleaning and analysis using Pandas and NumPy.
+- Familiarity with Git.
+- Professional working proficiency in English.
+
+Nice to have
+- Experience with computer vision (OpenCV, image classification or object detection).
+- Experience with Docker.
+- Exposure to MLOps tools such as MLflow or Weights & Biases.
+- Experience deploying models behind an API (FastAPI or similar).
+- A degree in Computer Science, Mathematics or a related field.
+
+What we offer
+- Full-time permanent contract, 28,000 - 34,000 euros gross per year.
+- Fully remote within the EU, with two team meetups per year.
+- Learning budget of 1,000 euros per year.
+
+(Sample posting: Brightfield AI is a fictional company.)

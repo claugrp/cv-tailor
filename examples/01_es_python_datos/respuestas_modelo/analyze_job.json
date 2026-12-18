@@ -1,0 +1,44 @@
+{
+  "title": "Desarrollador/a Python Junior (Datos)",
+  "company": "Datalia Analytics",
+  "language": "es",
+  "must_have": [
+    "Conocimientos sólidos de Python y de la librería Pandas",
+    "Experiencia (profesional, en prácticas o en proyectos propios) en limpieza y análisis de datos",
+    "SQL y manejo de alguna base de datos relacional (preferiblemente PostgreSQL)",
+    "Control de versiones con Git",
+    "Capacidad para documentar el trabajo y comunicarlo a perfiles no técnicos"
+  ],
+  "nice_to_have": [
+    "Experiencia con FastAPI u otro framework web de Python",
+    "Docker y nociones de despliegue en la nube (AWS o GCP)",
+    "Experiencia con herramientas de visualización (Looker Studio, Power BI)",
+    "Tests automatizados con pytest",
+    "Formación en Machine Learning"
+  ],
+  "keywords": [
+    "Python",
+    "Pandas",
+    "SQL",
+    "PostgreSQL",
+    "Git",
+    "FastAPI",
+    "API REST",
+    "Docker",
+    "AWS",
+    "GCP",
+    "Looker Studio",
+    "Power BI",
+    "pytest",
+    "Machine Learning"
+  ],
+  "seniority": "junior",
+  "work_mode": "hybrid",
+  "location": "Ciudad",
+  "signals": [
+    "Contrato indefinido a jornada completa",
+    "Salario: 22.000 - 26.000 euros brutos al año",
+    "2 días por semana en la oficina de Ciudad",
+    "Plan de formación y mentor durante los primeros 6 meses"
+  ]
+}

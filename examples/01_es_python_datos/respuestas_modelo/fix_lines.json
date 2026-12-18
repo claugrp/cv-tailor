@@ -1,0 +1,8 @@
+{
+  "fixes": [
+    {
+      "uid": "L031",
+      "text": "Aplicación web full-stack con FastAPI y PostgreSQL: roles de usuario, registro de horas, analíticas y registro de auditoría."
+    }
+  ]
+}

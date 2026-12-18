@@ -1,0 +1,104 @@
+{
+  "matches": [
+    {
+      "ref": "M1",
+      "status": "cumple",
+      "evidence_ids": [
+        "sk-python",
+        "sk-pandas",
+        "proj-greenmart",
+        "proj-ecoenergy",
+        "edu-curso-python"
+      ],
+      "justification": "Python y Pandas constan como habilidades y se aplican en dos proyectos de datos; el uso acreditado de Pandas es académico, no profesional."
+    },
+    {
+      "ref": "M2",
+      "status": "cumple",
+      "evidence_ids": [
+        "exp-nexeus-a1",
+        "proj-greenmart-d1",
+        "proj-ecoenergy-d1"
+      ],
+      "justification": "Limpieza y análisis exploratorio de datos en las prácticas de Empresa de Datos (ejemplo) y en dos proyectos propios, que la oferta admite expresamente."
+    },
+    {
+      "ref": "M3",
+      "status": "parcial",
+      "evidence_ids": [
+        "sk-postgresql",
+        "sk-sqlite",
+        "proj-neocare"
+      ],
+      "justification": "Constan PostgreSQL y SQLite, y PostgreSQL se usó en NeocareHealth, pero SQL no aparece como habilidad ni hay un logro que describa consultas."
+    },
+    {
+      "ref": "M4",
+      "status": "cumple",
+      "evidence_ids": [
+        "sk-git",
+        "sk-github"
+      ],
+      "justification": "Git y GitHub figuran entre las herramientas y los proyectos están publicados en GitHub."
+    },
+    {
+      "ref": "M5",
+      "status": "cumple",
+      "evidence_ids": [
+        "exp-nexeus-a3",
+        "exp-nexeus-a2",
+        "sk-comunicacion"
+      ],
+      "justification": "Redactó documentación técnica y manuales de despliegue y elaboró informes interactivos en las prácticas."
+    },
+    {
+      "ref": "N1",
+      "status": "parcial",
+      "evidence_ids": [
+        "sk-fastapi",
+        "proj-neocare",
+        "sk-flask"
+      ],
+      "justification": "FastAPI se usó en un proyecto académico completo, pero no hay experiencia profesional con frameworks web."
+    },
+    {
+      "ref": "N2",
+      "status": "no_consta",
+      "evidence_ids": [],
+      "justification": "El CV no menciona Docker, AWS ni GCP; solo despliegues de un proyecto académico en Render y Vercel."
+    },
+    {
+      "ref": "N3",
+      "status": "cumple",
+      "evidence_ids": [
+        "exp-nexeus-a2",
+        "sk-looker-studio",
+        "proj-ecoenergy"
+      ],
+      "justification": "Dashboards e informes con Looker Studio en las prácticas y en un proyecto académico. Power BI no consta."
+    },
+    {
+      "ref": "N4",
+      "status": "no_consta",
+      "evidence_ids": [],
+      "justification": "El CV no menciona pytest ni tests automatizados."
+    },
+    {
+      "ref": "N5",
+      "status": "cumple",
+      "evidence_ids": [
+        "edu-master-ia",
+        "cert-ibm-ai-fundamentals",
+        "cert-google-ai-professional"
+      ],
+      "justification": "Máster en Inteligencia Artificial en curso y dos certificaciones de IA."
+    }
+  ],
+  "suggestions": [
+    "Si manejas SQL, añádelo como habilidad explícita en el CV maestro: hoy la palabra no aparece y es un requisito obligatorio que un filtro automático buscará literalmente.",
+    "En el logro de limpieza de datos de Empresa de Datos, indica en el campo tech las herramientas que usaste si fueron Python y Pandas: es el núcleo del puesto y ahora mismo solo lo respaldan proyectos académicos.",
+    "Docker no consta: contenerizar NeocareHealth o uno de tus proyectos de datos sería una forma breve y demostrable de cubrirlo.",
+    "Añade tests con pytest a uno de tus repositorios públicos y refléjalo en la descripción del proyecto."
+  ],
+  "overall_comment": "Encaje alto para un puesto junior: los requisitos centrales (Python, Pandas, limpieza de datos, documentación) están respaldados, en parte por prácticas y en parte por proyectos académicos. Los huecos son concretos y acotados: SQL explícito, Docker, nube y tests."
+}

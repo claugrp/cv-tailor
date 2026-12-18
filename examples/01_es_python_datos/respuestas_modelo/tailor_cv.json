@@ -1,0 +1,151 @@
+{
+  "summary": {
+    "source_ids": [
+      "sum-perfil",
+      "proj-neocare"
+    ],
+    "text": "Desarrollador Python junior orientado a Ciencia de Datos, con experiencia en prácticas (Empresa de Datos (ejemplo)) en limpieza, análisis y visualización de datos. Autor, como proyecto académico, de una aplicación web full-stack con FastAPI y PostgreSQL. Cursando el Máster en Inteligencia Artificial e Ingeniería del Conocimiento. Cinco años liderando equipos y operaciones logísticas, con enfoque en procesos y resultados."
+  },
+  "experience": [
+    {
+      "id": "exp-nexeus",
+      "bullets": [
+        {
+          "id": "exp-nexeus-a1",
+          "text": "Limpieza y transformación de datos estructurados, y análisis exploratorio para extraer conclusiones."
+        },
+        {
+          "id": "exp-nexeus-a2",
+          "text": "Diseño y desarrollo de dashboards e informes interactivos con Looker Studio."
+        },
+        {
+          "id": "exp-nexeus-a3",
+          "text": "Redacción de documentación técnica y manuales de despliegue."
+        }
+      ]
+    },
+    {
+      "id": "exp-semilleros-jefe",
+      "bullets": [
+        {
+          "id": "exp-semilleros-jefe-a3",
+          "text": "Liderazgo, formación y coordinación diaria de un equipo multidisciplinar."
+        },
+        {
+          "id": "exp-semilleros-jefe-a2",
+          "text": "Control del ciclo de pedidos y evaluación del rendimiento mediante ERP."
+        }
+      ]
+    },
+    {
+      "id": "exp-garden-segundo",
+      "bullets": [
+        {
+          "id": "exp-garden-segundo-a2",
+          "text": "Dirección operativa del centro durante las ausencias del encargado."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-greenmart",
+      "bullets": [
+        {
+          "id": "proj-greenmart-d1",
+          "text": "Limpieza y normalización de un conjunto de 10.400 filas y 11 columnas: duplicados, nulos, valores atípicos y validación del 100 % de los totales."
+        }
+      ]
+    },
+    {
+      "id": "proj-ecoenergy",
+      "bullets": [
+        {
+          "id": "proj-ecoenergy-d1",
+          "text": "Análisis exploratorio que identificó una correlación de 0,89 entre consumo (kWh) y coste, y detección de variables sintéticas en el origen de datos."
+        }
+      ]
+    },
+    {
+      "id": "proj-neocare",
+      "bullets": [
+        {
+          "id": "proj-neocare-d1",
+          "text": "Aplicación web full-stack con API en FastAPI y base de datos PostgreSQL: roles de usuario, registro de horas, analíticas y registro de auditoría."
+        }
+      ]
+    }
+  ],
+  "education_ids": [
+    "edu-master-ia",
+    "edu-curso-python",
+    "edu-derecho"
+  ],
+  "certification_ids": [
+    "cert-google-ai-professional",
+    "cert-ibm-ai-fundamentals",
+    "cert-ai-app-building"
+  ],
+  "skills": [
+    {
+      "group_id": "skg-lenguajes",
+      "skill_ids": [
+        "sk-python",
+        "sk-javascript"
+      ]
+    },
+    {
+      "group_id": "skg-datos",
+      "skill_ids": [
+        "sk-pandas",
+        "sk-numpy",
+        "sk-looker-studio",
+        "sk-matplotlib",
+        "sk-seaborn"
+      ]
+    },
+    {
+      "group_id": "skg-bases-datos",
+      "skill_ids": [
+        "sk-postgresql",
+        "sk-sqlite"
+      ]
+    },
+    {
+      "group_id": "skg-backend-web",
+      "skill_ids": [
+        "sk-fastapi",
+        "sk-api-rest",
+        "sk-flask",
+        "sk-jwt",
+        "sk-react"
+      ]
+    },
+    {
+      "group_id": "skg-herramientas",
+      "skill_ids": [
+        "sk-git",
+        "sk-github",
+        "sk-jupyter",
+        "sk-vscode",
+        "sk-pycharm"
+      ]
+    },
+    {
+      "group_id": "skg-ia-ml",
+      "skill_ids": [
+        "sk-scikit-learn",
+        "sk-pytorch",
+        "sk-tensorflow"
+      ]
+    },
+    {
+      "group_id": "skg-blandas",
+      "skill_ids": [
+        "sk-comunicacion",
+        "sk-resolucion-problemas",
+        "sk-liderazgo"
+      ]
+    }
+  ]
+}

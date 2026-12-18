@@ -1,0 +1,17 @@
+{
+  "greeting": "Hola, equipo de Datalia Analytics:",
+  "paragraphs": [
+    "Os escribo por la vacante de Desarrollador/a Python Junior (Datos). Me interesa porque el puesto une las dos cosas en las que más he trabajado hasta ahora: preparar datos con Python y convertirlos en informes que otras personas puedan usar. Además, lo hacéis para clientes de retail y de energía, los dos sectores de mis proyectos de datos.",
+    "En mis prácticas en Empresa de Datos (ejemplo) me ocupé de la limpieza, transformación y análisis exploratorio de datos estructurados, desarrollé dashboards e informes interactivos con Looker Studio y redacté documentación técnica y manuales de despliegue. En proyectos académicos he trabajado con Python y Pandas: en GreenMart depuré un conjunto de 10.400 filas hasta validar el 100 % de los totales, y en NeocareHealth construí una aplicación web full-stack con FastAPI y PostgreSQL.",
+    "Vengo de cinco años liderando equipos y operaciones logísticas, así que estoy acostumbrado a cumplir plazos y a explicar mi trabajo a personas no técnicas. No he trabajado todavía con Docker ni con despliegues en la nube, y es lo siguiente que quiero aprender. Vivo en Ciudad, de modo que el modelo híbrido me encaja. Me gustaría contaros más en una entrevista."
+  ],
+  "closing": "Un saludo,",
+  "evidence_ids": [
+    "exp-nexeus-a1",
+    "exp-nexeus-a2",
+    "exp-nexeus-a3",
+    "proj-greenmart",
+    "proj-neocare",
+    "sum-perfil"
+  ]
+}

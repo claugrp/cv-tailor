@@ -1,0 +1,48 @@
+{
+  "title": "Junior Machine Learning Engineer",
+  "company": "Brightfield AI",
+  "language": "en",
+  "must_have": [
+    "Good Python skills",
+    "Hands-on experience with PyTorch or TensorFlow (academic projects are fine)",
+    "Understanding of the fundamentals of machine learning and neural networks",
+    "Experience with data cleaning and analysis using Pandas and NumPy",
+    "Familiarity with Git",
+    "Professional working proficiency in English"
+  ],
+  "nice_to_have": [
+    "Experience with computer vision (OpenCV, image classification or object detection)",
+    "Experience with Docker",
+    "Exposure to MLOps tools such as MLflow or Weights & Biases",
+    "Experience deploying models behind an API (FastAPI or similar)",
+    "A degree in Computer Science, Mathematics or a related field"
+  ],
+  "keywords": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "machine learning",
+    "neural networks",
+    "deep learning",
+    "Pandas",
+    "NumPy",
+    "Git",
+    "computer vision",
+    "OpenCV",
+    "Docker",
+    "MLOps",
+    "MLflow",
+    "Weights & Biases",
+    "FastAPI"
+  ],
+  "seniority": "junior",
+  "work_mode": "remote",
+  "location": "Remote (EU time zones)",
+  "signals": [
+    "Full-time permanent contract",
+    "Salary: 28,000 - 34,000 euros gross per year",
+    "Two team meetups per year",
+    "Learning budget of 1,000 euros per year",
+    "Team of 14 people across Spain, Portugal and Germany"
+  ]
+}

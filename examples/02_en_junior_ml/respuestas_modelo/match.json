@@ -1,0 +1,107 @@
+{
+  "matches": [
+    {
+      "ref": "M1",
+      "status": "cumple",
+      "evidence_ids": [
+        "sk-python",
+        "edu-curso-python",
+        "proj-greenmart",
+        "proj-ecoenergy"
+      ],
+      "justification": "Python es el lenguaje principal del CV: curso específico y dos proyectos de datos."
+    },
+    {
+      "ref": "M2",
+      "status": "cumple",
+      "evidence_ids": [
+        "edu-master-ia-d1",
+        "sk-pytorch",
+        "sk-tensorflow"
+      ],
+      "justification": "Prácticas con PyTorch y TensorFlow dentro del máster; la oferta acepta expresamente proyectos académicos."
+    },
+    {
+      "ref": "M3",
+      "status": "cumple",
+      "evidence_ids": [
+        "edu-master-ia",
+        "edu-master-ia-d1",
+        "cert-ibm-ai-fundamentals",
+        "cert-google-ai-professional"
+      ],
+      "justification": "Máster en IA en curso, con un proyecto de ML de extremo a extremo y una red neuronal, y dos certificaciones de fundamentos."
+    },
+    {
+      "ref": "M4",
+      "status": "cumple",
+      "evidence_ids": [
+        "proj-greenmart",
+        "exp-nexeus-a1",
+        "sk-pandas",
+        "sk-numpy"
+      ],
+      "justification": "Limpieza de datos con Pandas en GreenMart y limpieza y análisis en las prácticas. NumPy solo consta como habilidad, sin un proyecto que lo evidencie."
+    },
+    {
+      "ref": "M5",
+      "status": "cumple",
+      "evidence_ids": [
+        "sk-git",
+        "sk-github"
+      ],
+      "justification": "Git y GitHub figuran entre las herramientas."
+    },
+    {
+      "ref": "M6",
+      "status": "parcial",
+      "evidence_ids": [
+        "lang-ingles"
+      ],
+      "justification": "El CV indica inglés 'Alto', sin nivel MCER ni certificado, y no consta experiencia de trabajo en inglés."
+    },
+    {
+      "ref": "N1",
+      "status": "parcial",
+      "evidence_ids": [
+        "sk-opencv",
+        "edu-master-ia-d1"
+      ],
+      "justification": "OpenCV consta como habilidad y el máster incluye IA generativa en visión artificial, pero no hay un proyecto de clasificación o detección."
+    },
+    {
+      "ref": "N2",
+      "status": "no_consta",
+      "evidence_ids": [],
+      "justification": "El CV no menciona Docker."
+    },
+    {
+      "ref": "N3",
+      "status": "no_consta",
+      "evidence_ids": [],
+      "justification": "El CV no menciona herramientas de MLOps."
+    },
+    {
+      "ref": "N4",
+      "status": "parcial",
+      "evidence_ids": [
+        "sk-fastapi",
+        "proj-neocare"
+      ],
+      "justification": "Ha construido una aplicación con FastAPI, pero no ha desplegado un modelo detrás de una API."
+    },
+    {
+      "ref": "N5",
+      "status": "no_consta",
+      "evidence_ids": [],
+      "justification": "La titulación universitaria es Derecho, que no es un campo relacionado; el máster no es un grado."
+    }
+  ],
+  "suggestions": [
+    "Concreta tu nivel de inglés con una referencia MCER (B2, C1) o un certificado: el puesto es remoto en un equipo internacional y 'Alto' no le dice nada a un reclutador.",
+    "Publica en GitHub uno de los ejercicios del máster con PyTorch (por ejemplo, la red de predicción de abandono) y añádelo como proyecto al CV maestro: hoy tu evidencia de deep learning es solo una línea de formación.",
+    "Un proyecto pequeño de clasificación de imágenes con PyTorch y OpenCV cubriría el requisito deseable de visión artificial, que es justo el producto de esta empresa.",
+    "Docker y una herramienta de seguimiento de experimentos como MLflow no constan; son incorporables en el propio proyecto anterior."
+  ],
+  "overall_comment": "Encaje razonable para un puesto junior que acepta experiencia académica: los seis requisitos obligatorios están cubiertos salvo la acreditación del inglés. La debilidad es que toda la evidencia de deep learning procede de la formación y no hay ningún proyecto de visión artificial publicado."
+}

@@ -1,0 +1,17 @@
+{
+  "greeting": "Hello Brightfield AI team,",
+  "paragraphs": [
+    "I am applying for the Junior Machine Learning Engineer role. What caught my attention is the problem itself: detecting panel defects from drone imagery is a concrete use of computer vision, an area I am studying right now, and I would like my first ML role to be on a product like that.",
+    "I am completing a Master's in Artificial Intelligence and Knowledge Engineering, where I work hands-on with PyTorch and TensorFlow: an end-to-end ML project, a neural network for customer churn prediction and generative AI in computer vision. On the data side, during my internship at Empresa de Datos (ejemplo) I cleaned and analysed structured data, and in an academic project I cleaned a retail dataset of 10,400 rows with Pandas, validating 100% of the totals.",
+    "Before moving into software I spent five years leading teams and logistics operations, so I am used to deadlines and to explaining my work clearly. I have not used Docker or MLOps tools such as MLflow yet, and my degree is in Law rather than Computer Science. I would rather say so now and show you how I am closing those gaps. I would be glad to talk it through on a call."
+  ],
+  "closing": "Best regards,",
+  "evidence_ids": [
+    "edu-master-ia",
+    "edu-master-ia-d1",
+    "exp-nexeus-a1",
+    "proj-greenmart",
+    "sum-perfil",
+    "edu-derecho"
+  ]
+}
